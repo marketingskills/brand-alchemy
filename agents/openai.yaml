@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Alchemy"
+  short_description: "Behavioral branding and positioning decision tree based on Rory Sutherland"
+  default_prompt: "Use $brand-alchemy to walk through the behavioral branding and positioning decision tree for my brand."
