@@ -1,14 +1,20 @@
 # Brand Alchemy
 
-Install the skill:
+Find a reason for buyers to choose your brand. Compare what competitors promise with what buyers struggle to do. Choose a position and design a small test before changing the brand.
+
+[Marketing Skills](https://marketingskills.net/skills/brand-alchemy/) · [Install](#install) · [Try it](#try-it) · [Related skills](#related-skills) · [Licence](LICENSE)
+
+## Install
 
 ```bash
 npx skills add marketingskills/brand-alchemy
 ```
 
-`brand-alchemy` is an open-source agent skill that runs a branching behavioral branding and positioning decision tree when starting a new brand or repositioning an existing one.
+## Try it
 
-It turns Rory Sutherland's principles from [*Give Me 25 Minutes, I'll Make You Disgustingly Good At Marketing*](https://www.youtube.com/watch?v=m0nDEOUj88k) and the primary books and essays he cites into an operational, gate-enforced workflow instead of a vague list of marketing quotes.
+> Use $brand-alchemy to position a mobile bike repair service for commuters. Which problem do other shops overlook? Give me one experiment to run this week.
+
+The decision tree draws on Rory Sutherland’s talk [*Give Me 25 Minutes, I'll Make You Disgustingly Good At Marketing*](https://www.youtube.com/watch?v=m0nDEOUj88k) and the books and essays he cites.
 
 ## Sources it encodes
 
@@ -48,7 +54,7 @@ What makes it different from generic positioning prompts:
 - **Enforces real gates, not vibes.** Rewritten questions cannot merely rephrase the default question; reverse benchmarking requires refusing at least three real industry metrics; the Call Ron / Brunch Sign caps at 20 words; era-hostage names (`i-Whatever`, `-ify`, `-ly`) are flagged; failed logo-swap tests force a loop back; opinion surveys and focus groups are rejected in favor of observable behavioral experiments.
 - **Ships a zero-dependency Python CLI state machine** (`scripts/decision_tree.py`) so agents or humans can run, validate, and export reproducible JSON or Markdown blueprints.
 
-## Quick start
+## More examples
 
 Invoke the skill in your coding or marketing agent:
 
@@ -115,6 +121,11 @@ The CLI uses only the Python 3 standard library.
 python3 -m unittest discover -s tests -v
 ```
 
+## Related skills
+
+- [Creative Multiverse](https://github.com/marketingskills/creative-multiverse) · Explore several ways to tell the same story.
+- [LadderFunnel Architect](https://github.com/marketingskills/ladder-funnel) · Turn a first purchase into a recurring offer.
+
 ## License
 
-MIT. See [LICENSE](LICENSE).
+[MIT](LICENSE)
